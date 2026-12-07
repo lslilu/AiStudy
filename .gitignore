@@ -1,0 +1,44 @@
+# ========== PyCharm / JetBrains IDE 本地配置 ==========
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ========== Python 字节码与测试缓存 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ========== 虚拟环境 ==========
+.venv/
+venv/
+env/
+ENV/
+
+# ========== 构建与打包产物 ==========
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ========== 环境变量与本地密钥 ==========
+.env
+.env.*
+!.env.example
+
+# ========== 日志与临时文件 ==========
+*.log
+*.tmp
+*.swp
+*~
+
+# ========== 操作系统生成文件 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
